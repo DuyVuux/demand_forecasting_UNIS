@@ -1,0 +1,16 @@
+name,type,unit,source,description,processing
+Date,date,YYYY-MM-DD,raw,Transaction date,Parsed and filtered 2023-01-01..2024-12-31
+F_SKU,string,,raw,SKU identifier,Trim/normalize
+Category,string,,raw,Product category,Normalize unicode
+Region,string,,raw,Sales region,Standardize mapping
+BranchCode,string,,raw,Branch code,As-is
+Quantity,float,unit,raw,Units sold per day,Negative-to-zero clamp; outlier review
+Price,float,currency,price_list,Listed price (if available),Merge by SKU/date
+PromoPrice,float,currency,promo,Promotional price (if available),Merge; compute discount
+DiscountFlag,int,{0,1},promo,Promotion active flag,Derived from price/promo
+EventFlag,int,{0,1},events,Business event flag (campaign/project/holiday),From events calendar
+DayType,string,enum(calendar),calendar,Working/Weekend/Holiday,Derived from calendar
+WeekOfYear,int,1..53,derived,Week number,From Date
+Month,int,1..12,derived,Calendar month,From Date
+JulianDay,int,,derived,Julian day number,From Date
+LunarDate,string,YYYY-MM-DD,derived,Vietnamese lunar date,From Date

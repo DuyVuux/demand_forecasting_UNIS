@@ -1,0 +1,17 @@
+feature_name,group,creation,window,used_by_models,notes
+lag_Quantity_1,lag,shift,1,ML;DL,Recent level
+lag_Quantity_2,lag,shift,2,ML;DL,
+lag_Quantity_7,lag,shift,7,ML;DL,Weekly lag
+roll_mean_7,rolling,mean,7,ML;DL,Smoothing weekly
+roll_std_7,rolling,std,7,ML;DL,Volatility
+roll_mean_28,rolling,mean,28,ML;DL,Monthly trend
+price_ratio,price,PromoPrice/NULL-safe/Price,,ML;DL,Discount intensity
+discount_flag,event,threshold on price_ratio,,Classical;ML;DL,Regressor/flag
+event_flag,event,calendar join,,Classical;ML;DL,Campaign/holiday/project
+fourier_sin_365,seasonal,Fourier term,365,Classical (Prophet),Annual seasonality
+fourier_cos_365,seasonal,Fourier term,365,Classical (Prophet),Annual seasonality
+month_dummies,seasonal,one-hot,12,Classical;ML,Monthly seasonality
+sin_doy,time,2π*dayofyear/365,,DL,Continuous seasonality
+cos_doy,time,2π*dayofyear/365,,DL,Continuous seasonality
+region_id,cat,encoding,,ML;DL,One-hot/target/embedding
+category_id,cat,encoding,,ML;DL,One-hot/target/embedding
