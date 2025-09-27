@@ -1,0 +1,8 @@
+pandas
+numpy
+openpyxl
+python-dateutil
+astropy
+jupyter
+ipykernel
+
