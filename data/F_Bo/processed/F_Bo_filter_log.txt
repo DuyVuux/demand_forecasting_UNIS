@@ -1,0 +1,28 @@
+
+F_Bo Data Filtering Log
+========================
+Execution Date: 2025-10-30 17:40:45
+
+Input File: /home/duykhongngu28/massive/unis_demand_forecast/data/F_Bo/raw/F_Bo.csv
+Output File: /home/duykhongngu28/massive/unis_demand_forecast/data/F_Bo/processed/F_Bo_min1year_filtered.csv
+
+Original Data:
+- Total products: 123
+- Total records: 60,917
+- Date range: 2023-01-02 00:00:00 to 2025-06-30 00:00:00
+
+Filtering Criteria:
+- Minimum days required: 365
+
+Filtered Data:
+- Products retained: 92 (74.80%)
+- Products removed: 31 (25.20%)
+- Records retained: 55,537 (91.17%)
+
+Data Quality:
+- Missing dates: 0
+- Duplicate records: 0
+
+Notes:
+- Filter removes products with < 365 days of sales history
+- Remaining products suitable for time series forecasting

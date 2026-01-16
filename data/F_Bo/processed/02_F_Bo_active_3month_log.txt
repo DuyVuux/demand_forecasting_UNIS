@@ -1,0 +1,37 @@
+
+F_Bo Active Product Filtering Log
+==================================
+Execution Date: 2025-10-30 18:04:47
+
+Input File: /home/duykhongngu28/massive/unis_demand_forecast/data/F_Bo/processed/01_F_Bo_min1year_filtered.csv
+Output File: /home/duykhongngu28/massive/unis_demand_forecast/data/F_Bo/processed/02_F_Bo_active_3month.csv
+
+Filtering Criteria:
+- Active products: Sales within last 90 days
+- Threshold date: 2025-04-01 00:00:00
+- Last date in data: 2025-06-30 00:00:00
+
+Results:
+- Total products analyzed: 92
+- Active products (retained): 91 (98.91%)
+- Inactive products (removed): 1 (1.09%)
+
+Records:
+- Original records: 55,537
+- Filtered records: 55,097
+- Removed records: 440
+- Record retention: 99.21%
+
+Inactive Products List:
+
+- A36AW303-A36AG403D-A36AG403: Gạch30x60MSA36AG403Loại3 (Last sale: 2024-12-06, Days ago: 206)
+
+Data Quality:
+- Missing dates: 0
+- Duplicate records: 0
+- Date range: 2023-01-02 00:00:00 to 2025-06-30 00:00:00
+
+Notes:
+- Filter removes products with no sales in last 90 days
+- Focuses forecasting on currently active products
+- Suitable for production forecasting models

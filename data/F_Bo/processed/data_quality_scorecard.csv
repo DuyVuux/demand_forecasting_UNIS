@@ -1,0 +1,5 @@
+Aspect,Score,Weight
+Completeness,100,0.3
+Consistency,100,0.2
+Volatility,40,0.3
+Temporal Coverage,100,0.2

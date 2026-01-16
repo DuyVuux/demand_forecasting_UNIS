@@ -1,0 +1,16 @@
+,,,Quantity,Quantity
+,,,count,mean
+Category,Region,outlier_type,,
+F_Bộ,HỒCHÍMINH,collective,14,6744.43
+F_Bộ,HỒCHÍMINH,contextual_holiday,1,3098.0
+F_Bộ,HỒCHÍMINH,point,40,3169.25
+F_Bộ,MIỀNTRUNG,collective,42,3824.69
+F_Bộ,MIỀNTRUNG,point,6,2493.33
+F_Bộ,TÂYNAMBỘ,collective,152,4840.82
+F_Bộ,TÂYNAMBỘ,contextual_holiday,8,3514.0
+F_Bộ,TÂYNAMBỘ,point,297,4133.55
+F_Bộ,TÂYNGUYÊN,collective,16,2658.19
+F_Bộ,TÂYNGUYÊN,point,4,1219.0
+F_Bộ,ĐÔNGNAMBỘ,collective,207,5637.02
+F_Bộ,ĐÔNGNAMBỘ,contextual_holiday,7,3300.29
+F_Bộ,ĐÔNGNAMBỘ,point,137,2936.39
